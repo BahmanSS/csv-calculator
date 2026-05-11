@@ -1,0 +1,4 @@
+,Price,Quantity,Total
+1,100,5,=Price1*Quantity1
+2,50,10,=Price2*Quantity2
+3,75,8,=Total1+Total2
